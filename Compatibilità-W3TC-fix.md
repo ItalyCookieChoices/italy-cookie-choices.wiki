@@ -103,3 +103,5 @@ if ( !isset( $_COOKIE['displayCookieConsent'] ) ){
     define('WP_CACHE', true); // Added by W3 Total Cache
 }
 ```
+
+More info https://github.com/ItalyCookieChoices/italy-cookie-choices/pull/52
