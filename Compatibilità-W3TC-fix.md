@@ -59,6 +59,7 @@ if ( !isset( $_COOKIE['displayCookieConsent'] ) ){
     return;
 }
 ```
+** Verificare ugualmente che non vi sia lo snippet di WPSuperCache nel file .htaccess**
 
 Se si utilizza
 **Utilizza mod_rewrite per servire i file in cache. (Raccomandato)**
@@ -94,6 +95,11 @@ a voi espertoni di WP la soluzione
 P.S.:
 vi fornisco anche anche un'altra possibilita (alternativa alla modifica in advancedd-cache.php)
 nel wp-config.php
+**sostituire la riga
+```
+define('WP_CACHE', true);
+```
+**con**
 ```
 if ( !isset( $_COOKIE['displayCookieConsent'] ) ){
     /** Disable Cache */
