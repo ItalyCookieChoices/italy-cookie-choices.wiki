@@ -59,7 +59,7 @@ if ( !isset( $_COOKIE['displayCookieConsent'] ) ){
     return;
 }
 ```
-** Verificare ugualmente che non vi sia lo snippet di WPSuperCache nel file .htaccess**
+**Verificare ugualmente che non vi sia lo snippet di WPSuperCache nel file .htaccess**
 
 Se si utilizza
 **Utilizza mod_rewrite per servire i file in cache. (Raccomandato)**
