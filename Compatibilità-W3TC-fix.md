@@ -72,3 +72,34 @@ la riga
 ```
 RewriteCond %{HTTP:Cookie} displayCookieConsent [NC]
 ```
+
+La riga per W3TC
+```
+RewriteCond %{HTTP_COOKIE} displayCookieConsent [NC]
+```
+
+e la riga per WP SUPER CACHE
+```
+RewriteCond %{HTTP:Cookie} displayCookieConsent [NC]
+```
+
+Inoltre ci sarebbe da avvisare che i plugin possono mofificare il file htaccess, duqnue o lo controllano o lo rendono non modificabile automaticamente.
+
+
+Inoltre,
+mi sono accorto che entrambi i plugin automodificano il file advanced-cache.php
+eliminando il codice inserito
+a voi espertoni di WP la soluzione
+
+P.S.:
+vi fornisco anche anche un'altra possibilita (alternativa alla modifica in advancedd-cache.php)
+nel wp-config.php
+```
+if ( !isset( $_COOKIE['displayCookieConsent'] ) ){
+    /** Disable Cache */
+    define('WP_CACHE', false); // Added by ItalyCookieChoices
+} else {
+    /** Enable W3 Total Cache */
+    define('WP_CACHE', true); // Added by W3 Total Cache
+}
+```
