@@ -46,3 +46,29 @@ if (!defined('ABSPATH')) {
 }
 .......
 ```
+
+
+Per WP SUper Cache
+
+se si utilizza 
+**Utilizza PHP per servire i file in cache.**
+aggiungere in advanced-cache.php (in principio)
+
+```
+if ( !isset( $_COOKIE['displayCookieConsent'] ) ){
+    return;
+}
+```
+
+Se si utilizza
+**Utilizza mod_rewrite per servire i file in cache. (Raccomandato)**
+
+aggiungere nell'.htaccess
+prima di ogni riga
+```
+RewriteCond %{HTTP:Cookie} !^.*(comment_author_|wordpress_logged_in|wp-postpass_).*$
+```
+la riga
+```
+RewriteCond %{HTTP:Cookie} displayCookieConsent [NC]
+```
