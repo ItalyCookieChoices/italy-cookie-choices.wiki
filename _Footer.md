@@ -1,0 +1,1 @@
+More info https://github.com/ItalyCookieChoices/italy-cookie-choices/pull/52
