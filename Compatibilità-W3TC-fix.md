@@ -65,7 +65,7 @@ Se si utilizza
 **Utilizza mod_rewrite per servire i file in cache. (Raccomandato)**
 
 aggiungere nell'.htaccess
-prima di ogni riga
+prima della riga
 ```
 RewriteCond %{HTTP:Cookie} !^.*(comment_author_|wordpress_logged_in|wp-postpass_).*$
 ```
@@ -74,23 +74,13 @@ la riga
 RewriteCond %{HTTP:Cookie} displayCookieConsent [NC]
 ```
 
-La riga per W3TC
-```
-RewriteCond %{HTTP_COOKIE} displayCookieConsent [NC]
-```
 
-e la riga per WP SUPER CACHE
-```
-RewriteCond %{HTTP:Cookie} displayCookieConsent [NC]
-```
-
-Inoltre ci sarebbe da avvisare che i plugin possono mofificare il file htaccess, duqnue o lo controllano o lo rendono non modificabile automaticamente.
+I plugin possono modificare il file htaccess, dunque o lo si controlla ad ogni azione sui plugin effettuata nell'admin Wordpress o si rendono non modificabile automaticamente.
 
 
 Inoltre,
-mi sono accorto che entrambi i plugin automodificano il file advanced-cache.php
+entrambi i plugin automodificano il file advanced-cache.php
 eliminando il codice inserito
-a voi espertoni di WP la soluzione
 
 P.S.:
 vi fornisco anche anche un'altra possibilita (alternativa alla modifica in advancedd-cache.php)
