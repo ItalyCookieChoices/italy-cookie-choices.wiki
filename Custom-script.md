@@ -1,3 +1,7 @@
+## Cosa blocca esattamente il plugin
+
+Il plugin blocca tutti quegli snippet contenuti nei tag: `<script></script>` `<iframe></iframe>` `<embed></embed>`
+
 ## Come trovare gli script
 
 Premendo CTRL + U sul browser si aprirà una nuova tab/pagina in cui ci sarà il codice sorgente reale della pagina, ovvero quello che il server invia al browser.
