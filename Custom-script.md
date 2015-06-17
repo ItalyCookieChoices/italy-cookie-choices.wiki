@@ -60,7 +60,9 @@ Per esempio:
 
 include tutti gli script javascript del tipo:
 
-```<script src="/assets/js/file1.js"></script>
+```
+<script src="/assets/js/file1.js"></script>
 <script src="/assets/js/file2.js"></script>
 <script src="/assets/js/dir1.file3.js ></script>
-<script src="/assets/js/dir1/subdir2/file4.js ></script>```
+<script src="/assets/js/dir1/subdir2/file4.js ></script>
+```
