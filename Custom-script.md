@@ -1,4 +1,9 @@
-Esempio di come inserire gli script da bloccare:
+## Come trovare gli script
+
+Premendo CTRL + U sul browser si aprirà una nuova tab/pagina in cui ci sarà il codice sorgente reale della pagina, ovvero quello che il server invia al browser.
+In questa pagine si deve ricercare la parte di codice che sarà da inserire nella textarea, per fare una ricerca si usa la combinazione di tasti CTRL + F, nel campo di ricerca si può inserire per esempio `<script` e vedere in quale tag è prsente lo script che installa cookie e che non viene bloccato, una volta trovato copiare l'intero snippet compreso del suo tag contenitore, es: `<script>...</script>` e inserirlo nella textarea apposita.
+
+## Esempio di come inserire gli script da bloccare:
 
 Cercare lo script nel codice sorgente della pagina (da browser ctrl + u) e inserire così com'e nella text area separando gli script con `<---------SEP--------->`
 
