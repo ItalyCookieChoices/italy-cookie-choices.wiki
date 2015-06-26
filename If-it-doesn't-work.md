@@ -1,9 +1,34 @@
-Prova a fare questo:
+## Prova a fare questo:
 
-Pulisci cache e cookie del browser ed eventuale plugin di cache
+* Pulisci cache e cookie del browser ed eventuale plugin di cache
+* Disabilita tutti i plugin  e riprova
+* Se funziona riattiva i plugin uno alla volta
+* Se non funziona riattiva il tema standard e riprova
 
-Disabilita tutti i plugin  e riprova
+## Se ancora non funziona qui altre prove che si possono fare
 
-Se funziona riattiva i plugin uno alla volta
+* Cancellare il plugin e ricaricarlo installandolo dal repo di WordPress
+* Oppure cancellarlo e ricaricarlo via FTP per esempio con filezilla
+* [Oppure cancellarlo e ricaricare una versione precedente](https://github.com/ItalyCookieChoices/italy-cookie-choices/releases)
 
-Se non funziona riattiva il tema standard e riprova
+## Ulteriore test
+
+Attivare il debug di WordPress mettendo come valore `TRUE` la costante `WP_DEBUG` in questo modo:
+
+Prima:
+
+`define('WP_DEBUG', false);`
+
+e dopo
+
+`define('WP_DEBUG', true);`
+
+## Informazioni utili che ci potrebbero servire
+
+alcune informazioni utili che potrebbero aiutarci ad aiutarti sono:
+
+* Versione PHP del server
+* Versione WordPress in uso
+* Eventuali errori del PHP
+* Configurazione plugin (va bene anche screenshot)
+* Esito del test fatto precedentemente
