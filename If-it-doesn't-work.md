@@ -15,7 +15,7 @@
 
 Verificare che nel tema sia presente la funzione `wp_footer()` (di solito presente nel file `footer.php` altrimenti va cercata negli altri files) alla quale il plugin si aggancia per stampare lo snippet.
 
-Attivare il debug di WordPress mettendo come valore `TRUE` la costante `WP_DEBUG` in questo modo:
+Attivare il debug di WordPress mettendo come valore `TRUE` la costante `WP_DEBUG` che si trova nel file `wp_config.php` nella root dell'intallazione in questo modo:
 
 Prima:
 
