@@ -57,6 +57,8 @@ Dalla versione 2.2.0 è possible non bloccare quegli script (o altri contenuti b
 Inoltre sia per esclusione custom script da blocco automatico body, sia per blocca custom script in head e footer è possibile usare una specie di esperssione regolare:
 Per esempio:
 `<script src="/assets/js/<---------SOMETHING--------->.js" ></script>`
+oppure
+`<script<---------SOMETHING--------->esempio-facebook<---------SOMETHING--------->></script>`
 
 include tutti gli script javascript del tipo:
 
