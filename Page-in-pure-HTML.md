@@ -10,8 +10,9 @@ Siccome in Italy Cookie Choices il plugin javascript di google è pesantemente m
 
 ES:
 ```
-<!-- Codice Italy Cookie Choices -->
-</body>
+    <!-- Codice Italy Cookie Choices -->
+    </body>
+</html>
 ```
 
 Il codice generato non ha nessuna dipendenza (jQuery o altri frameworks).
