@@ -11,7 +11,7 @@ Siccome in Italy Cookie Choices il plugin javascript di google è pesantemente m
 ES:
 ```
     <!-- Italy Cookie Choices -->< style...
-    ....
+    //codice
     </ noscript>
     </body>
 </html>
