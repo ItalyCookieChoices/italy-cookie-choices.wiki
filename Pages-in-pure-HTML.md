@@ -10,9 +10,8 @@ Siccome in Italy Cookie Choices il plugin javascript di google è pesantemente m
 
 ES:
 ```
-    <!-- Italy Cookie Choices -->< style...
-    //codice
-    </ noscript>
+    <!-- Italy Cookie Choices -->
+    //qui il resto del codice
     </body>
 </html>
 ```
