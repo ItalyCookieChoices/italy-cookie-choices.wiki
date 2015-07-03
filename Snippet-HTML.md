@@ -1,1 +1,1 @@
-Per usare lo snippet creato dal plugin su siti non WordPress copiare lo snippet che si trova all'interno del sorgente della pagina (da browser premere ctrl + u e cercare il codice dopo `<!-- Italy Cookie Choices -->`) quindi copiare e incollare prima della chiusura di body </body>.
+Spostata a questo indirizzo https://github.com/ItalyCookieChoices/italy-cookie-choices/wiki/Pages-in-pure-HTML
