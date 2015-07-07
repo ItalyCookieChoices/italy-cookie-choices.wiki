@@ -77,7 +77,7 @@ Questo sotto invece bloccherà uno script inline (es GA):
 ```
 <script><---------SOMETHING--------->GoogleAnalyticsObject<---------SOMETHING---------></script>
 ```
-e bloccherà questo snippet:
+e bloccherà lo snippet che contiene GoogleAnalyticsObject al suo interno:
 ```
 <script>(function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;e=o.createElement(i);r=o.getElementsByTagName(i)[0];e.src='https://www.google-analytics.com/analytics.js';r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));ga('create','UA-xxxxxxx-x','auto');ga('send','pageview');</script>
 ```
