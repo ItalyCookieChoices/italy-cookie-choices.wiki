@@ -54,13 +54,17 @@ Quindi il risultato dovrebbe essere questo>
 
 Dalla versione 2.2.0 è possible non bloccare quegli script (o altri contenuti bloccati dal plugin) semplicemente aggiungendo il relativo snippet nell'apposita nuova textarea del pannello del plugin come indicato sopra.
 
-Inoltre sia per esclusione custom script da blocco automatico body, sia per blocca custom script in head e footer è possibile usare una specie di esperssione regolare:
-Per esempio:
-`<script src="/assets/js/<---------SOMETHING--------->.js" ></script>`
-oppure
-`<script<---------SOMETHING--------->esempio-facebook<---------SOMETHING--------->></script>`
+Inoltre sia per esclusione custom script da blocco automatico body, sia per blocca custom script in head e footer è possibile usare una specie di espressione regolare (una regex o espressione regolare serve per trovare all'interno di una stringa (testo) un determinato valore che può essere sia esatto sia un pattern di valori per trovare più di una occorrenza).
 
-include tutti gli script javascript del tipo:
+Nel nostro caso per semplificare le cose (che sono comunque ancora complesse) è stato introdotto SOMETHING (che non ha nulla a che vedere con SEP), questo pattern serve per trovare un determinato script che contiene una parola specifica, quindi invece di copiare l'intero script così come viene stampato nel sorgente si può usare SOMETHING in questi due modi:
+```
+<script src="/assets/js/<---------SOMETHING--------->.js" ></script>
+```
+oppure
+```
+<script<---------SOMETHING--------->esempio-facebook<---------SOMETHING--------->></script>
+```
+Questi sopra bloccheranno tutti gli script javascript esterni del tipo:
 
 ```
 <script src="/assets/js/file1.js"></script>
@@ -69,12 +73,10 @@ include tutti gli script javascript del tipo:
 <script src="/assets/js/dir1/subdir2/file4.js ></script>
 ```
 
-Per bloccare uno snippet e non solo un file esterno la sintassi è simile a questa:
-
+Questo sotto invece bloccherà uno script inline (es GA):
 ```
 <script><---------SOMETHING--------->GoogleAnalyticsObject<---------SOMETHING---------></script>
 ```
-
 e bloccherà questo snippet:
 ```
 <script>(function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;e=o.createElement(i);r=o.getElementsByTagName(i)[0];e.src='https://www.google-analytics.com/analytics.js';r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));ga('create','UA-xxxxxxx-x','auto');ga('send','pageview');</script>
