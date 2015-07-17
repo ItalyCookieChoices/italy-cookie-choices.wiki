@@ -27,6 +27,8 @@ e dopo
 
 In questo modo verranno visualizzati se presenti eventuali errori php (consiglio però comunque di disattivare tutti gli altri plugin ed attivare il tema standard perché molto spesso potrebbero esserci diversi errori causati da un cattivo sviluppo degli altri plugin).
 
+Ulteriori informazioni qui https://codex.wordpress.org/it:Debug_in_WordPress
+
 ## Informazioni utili che ci potrebbero servire
 
 alcune informazioni utili che potrebbero aiutarci ad aiutarti sono:
