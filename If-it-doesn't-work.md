@@ -38,3 +38,4 @@ alcune informazioni utili che potrebbero aiutarci ad aiutarti sono:
 * Eventuali errori del PHP
 * Configurazione plugin (va bene anche screenshot)
 * Esito del test fatto precedentemente
+* Multisito o sito normale
