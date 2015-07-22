@@ -29,13 +29,23 @@ In questo modo verranno visualizzati se presenti eventuali errori php (consiglio
 
 Ulteriori informazioni qui https://codex.wordpress.org/it:Debug_in_WordPress
 
+## Ricaricare i file di WordPress
+
+In alcuni casi il problema era proprio l'installazione di WordPress corrotta che causava problemi con gli aggiornamenti un altro tentativo è quello di ricaricare i file di WordPress aggiornato (https://it.wordpress.org/) via FTP sovrascrivendo quelli presenti, facendo questa operazione non si perde nulla poiché verranno sovrascritti solamente i file di sistema di WP, tutti i file personali saranno conservati, se hai paura puoi sempre fare un backup dei dati.
+
+## Fai delle prova anche su altri siti
+
+Se hai la possibilità fai delle prove anche su altri siti WordPress, anche in locale (sul tuo computer) va bene questo perché su alcuni siti ci possono essere già dei problemi irrisolti che causano conflitti, il test migliore sarebbe quello di fare anche un'installazione o un aggiornamento su un WordPress appena installato.
+
 ## Informazioni utili che ci potrebbero servire
 
 alcune informazioni utili che potrebbero aiutarci ad aiutarti sono:
 
 * Versione PHP del server
 * Versione WordPress in uso
-* Eventuali errori del PHP
-* Configurazione plugin (va bene anche screenshot)
+* Eventuali errori del PHP (attiva il debug per vederli)
+* Lista dei plugin attivi
+* Configurazione del plugin (va bene anche screenshot)
 * Esito del test fatto precedentemente
 * Multisito o sito normale
+* Qualsiasi informazione possa essere utile
