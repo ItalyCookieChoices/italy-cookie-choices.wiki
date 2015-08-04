@@ -81,3 +81,7 @@ e bloccherà lo snippet che contiene GoogleAnalyticsObject al suo interno:
 ```
 <script>(function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;e=o.createElement(i);r=o.getElementsByTagName(i)[0];e.src='https://www.google-analytics.com/analytics.js';r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));ga('create','UA-xxxxxxx-x','auto');ga('send','pageview');</script>
 ```
+
+## Possibili problemi
+
+E' capitato un problema con una mappa di google il cui script era molto corposo e con il custom block dava un errore del PHP `Warning: preg_replace()` https://github.com/ItalyCookieChoices/italy-cookie-choices/issues/127 per ovviare a questo problema l'unico modo è applicare il lazyload alla mappa di google, sul repo ci sono diversi plugin che fanno questo, cerca quello che si adatta meglio alle tue esigenze ed evita quelli non aggiornati da almeno 6 mesi.
