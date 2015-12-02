@@ -2,6 +2,56 @@
 
 Il plugin blocca in automatico tutti gli snippet contenuti nei tag: `<script></script>` `<iframe></iframe>` `<embed></embed>` dentro il body della pagina, sono esclusi dal blocco automatico gli hook wp_header() e wp_footer() i quali dovranno essere aggiunti nell'apposito box di blocco.
 
+## Differenze dei "blocchi" presenti
+
+I primi due lavorano solo sui widget e sul contenuto (ovvero gli articoli) e attualmente sono deprecati (ovvero in futuro probabilmente potrebbero essere eliminati), questi due non funzionano con i custom script, il terzo lavora su tutto ma con un criterio differente, header e footer sono lasciati a parte (perché in header e footer molto spesso ci sono script importanti per il funzionamento del sito).
+Ti scompongo la pagina seguendo lo schema del plugin con un esempio di HTML dummy (finto):
+
+## Contenuto in header
+```html
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <?php wp_head(); ?>
+    </head>
+```
+## Contenuto in body
+```html
+    <body>
+        <div>
+        	<div>
+        		<p>Contenuto</p>
+        	</div>
+        </div>
+```
+## Contenuto in footer
+```html
+		<?php wp_footer(); ?>
+        <script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+        <script>window.jQuery || document.write('<script src="js/vendor/jquery-1.10.2.min.js"><\/script>')</script>
+
+        <!-- Google Analytics: change UA-XXXXX-X to be your site's ID. -->
+        <script>
+            (function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=
+            function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;
+            e=o.createElement(i);r=o.getElementsByTagName(i)[0];
+            e.src='//www.google-analytics.com/analytics.js';
+            r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));
+            ga('create','UA-XXXXX-X');ga('send','pageview');
+        </script>
+    </body>
+</html>
+```
+
 ## Tag `<script>` in esame
 
 Prima di continuare è importante comprendere questo passaggio, il tag script a differenza degli altri due può avere differenti "modi" di scrittura dentro il sorgente, qui di seguito indico con tre esempi quali differenze si possono incontrare:
