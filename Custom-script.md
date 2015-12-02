@@ -2,11 +2,11 @@
 
 Il plugin blocca in automatico tutti gli snippet contenuti nei tag: `<script></script>` `<iframe></iframe>` `<embed></embed>` dentro il body della pagina, sono esclusi dal blocco automatico gli hook wp_header() e wp_footer() i quali dovranno essere aggiunti nell'apposito box di blocco.
 
-## Tag <script> in esame
+## Tag `<script>` in esame
 
 Prima di continuare è importante comprendere questo passaggio, il tag script a differenza degli altri due può avere differenti "modi" di scrittura dentro il sorgente, qui di seguito indico con tre esempi quali differenze si possono incontrare:
 
-### <script>
+### `<script>`
 Solitamente usato per inserire il codice javascript inline nella pagina in questo modo:
 ```javascript
 <script>
@@ -14,7 +14,7 @@ Solitamente usato per inserire il codice javascript inline nella pagina in quest
 </script>
 ```
 
-### <script type="text/javascript">
+### `<script type="text/javascript">`
 È uguale a quello precedente ma con l'aggiunta di `type="text/javascript"` al suo interno
 ```javascript
 <script type="text/javascript">
@@ -22,7 +22,7 @@ Solitamente usato per inserire il codice javascript inline nella pagina in quest
 </script>
 ```
 
-### <script src="url/del/mio/script.js" >
+### `<script src="url/del/mio/script.js" >`
 Questo a differenza dei due precedenti non ha codice inline ma ha la URL del file che il browser dovrà caricare nel quale è inserito il codice javascript da eseguire nella pagina, per esempio usato per caricare la libreria jQuery
 ```javascript
 <script src="url/del/mio/script.js" ></script>
