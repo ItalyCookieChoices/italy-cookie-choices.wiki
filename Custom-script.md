@@ -142,6 +142,29 @@ e bloccherà lo snippet che contiene GoogleAnalyticsObject al suo interno:
 <embed<---------SOMETHING--------->parola<---------SOMETHING--------->>
 ```
 
+## Come funziona il nuovo inserimento degli snippet
+
+Come avrai notata dall'ultima versione oltre alla textarea per inserire il codice custom è possibile usare anche le nuove input con relaitva select box (o menù a tendina) sulla destra, questi menù a tendina funzionano allo stesso modo dei tag <---------SOMETHING---------> ma ti danno il vantaggio di saltare la parte di configurazione dello snippet e utilizzare direttamente la tendina inserendo quella piccola porzione di codice che è presente solo in quello snippet, ti faccio un esempio, mettiamo che tu abbia il seguente script (o iframe o embed):
+```javascript
+<script>
+codice script
+var variabile = 1;
+faunzione(){
+   eseguo qualcosa;
+}
+</script>
+```
+Ovviamente è codice finto solo per fare un esempio, ora se osservi bene dentro quello snippet noterai che ci sono delle "parole" (chiedo scusa ai programmatori seri ma sto cercando di semplificare), codice, script, variabili ecc, bene, ora potresti per esempio creare uno snippet di blocco in questo modo:
+```javascript
+<script><---------SOMETHING--------->variabile<---------SOMETHING---------></script>
+```
+Come vedi ho sfruttato il nome "variabile" presente nello snippet precedente è ho inserito i tag `<---------SOMETHING--------->` alla sua sinistra e alla sua destra, la stessa cosa la possiamo fare con gli script che caricano un file piuttosto che avere il codice al suo interno semplicemente usando il tag `<---------SOMETHING--------->` subito appena dopo "script"
+```javascript
+<script<---------SOMETHING--------->NOME DEL FILE<---------SOMETHING---------></script>
+```
+Vedi la differenza fra i due?
+Bene, i vari select (le tendine) svolgono la stessa funzione dello snippet precedente ma ti risparmiano il tempo di dover scrivere tutto quel codice poiché verrà aggiunto in automatico da dentro il programma, tu dovrai solo o selezionare le voci presenti nella select box o inserire manualmente la parole dentro la input vuota a sinistra che nel nostro caso è "variabile", ora seguendo questa logica puoi applicare il sistema a script più complessi, ovviamente non è infallibile quindi dovrai tentare finché non trovi la combinazione giusta.
+
 ## Possibili problemi
 
 E' capitato un problema con una mappa di google il cui script era molto corposo e con il custom block dava un errore del PHP `Warning: preg_replace()` https://github.com/ItalyCookieChoices/italy-cookie-choices/issues/127 per ovviare a questo problema l'unico modo è applicare il lazyload alla mappa di google, sul repo ci sono diversi plugin che fanno questo, cerca quello che si adatta meglio alle tue esigenze ed evita quelli non aggiornati da almeno 6 mesi.
