@@ -43,6 +43,18 @@ Notato  la differenza? È mninima ma c'è, nel secondo manca il simbolo "maggior
 Premendo CTRL + U sul browser si aprirà una nuova tab/pagina in cui ci sarà il codice sorgente reale della pagina, ovvero quello che il server invia al browser.
 In questa pagine si deve ricercare la parte di codice che sarà da inserire nella textarea, per fare una ricerca si usa la combinazione di tasti CTRL + F, nel campo di ricerca si può inserire per esempio `<script` e vedere in quale tag è prsente lo script che installa cookie e che non viene bloccato, una volta trovato copiare l'intero snippet compreso del suo tag contenitore, es: `<script>...</script>` e inserirlo nella textarea apposita.
 
+## Come trovare gli script già bloccati
+
+Per inserire i vari banner che sostituiscono gli script presenti nella pagina (non quello standard) viene creato un elemento `<div class="el"></div>` inserito al posto dello script al cui interno viene "appeso" l'HTML che mostra il banner del blocco degli script quindi per trovarlo basta cliccare sul banner stesso con il tasto destro del mouse e cliccare sulla voce "ispeziona elmento", questo ti mostrerà la posizione e il codice del banner incriminato, ora devi salire di un livello rispetto all'elemento <div class="el"></div> ovvero clicchi sul div contenitore genitore, per esempio mettiamo che tu hai lo snippet precedente in questo modo:
+```html
+<div class="tua_classe">
+    <div class="el">qui c'è il resto del codice</div>
+</div>
+```
+In questo caso clicchi sul div con classe "tua_classe" in modo che venga evidenziato poi clicchi sul pulsante di accettazione (noterai che il banner sparisce sostituito da un tag <cookie></cookie>) e fai un refresh della pagina, quando la pagina sarà totalmente ricaricata troverai magicamente lo script che era stato bloccato, ora puoi fare copia e incolla e potrai inserirlo nel box per il blocco (in teoria il codice inserito così funziona ma in alcuni casi può non funzionare correttamente quindi è da provare) o utilizzare il nuvo metodo di inserimoneto degli script da bloccare inserendo solo una parola o selezionando dal menù a tendina se presente.
+
+Il secondo metodo si può fare utilizzando il filtro `icc_output_html` presente nel plugin ma bisogna conoscere il php (seguirà una guida)
+
 ## Esempio di come inserire gli script da bloccare:
 
 Cercare lo script nel codice sorgente della pagina (da browser ctrl + u) e inserire così com'e nella text area separando gli script con `<---------SEP--------->`
