@@ -1,6 +1,42 @@
 ## Cosa blocca esattamente il plugin
 
-Il plugin blocca tutti quegli snippet contenuti nei tag: `<script></script>` `<iframe></iframe>` `<embed></embed>` dentro body, sono esclusi gli hook wp_header() e wp_footer() i quali dovranno essere aggiunti a mano, vedi sotto:
+Il plugin blocca in automatico tutti gli snippet contenuti nei tag: `<script></script>` `<iframe></iframe>` `<embed></embed>` dentro il body della pagina, sono esclusi dal blocco automatico gli hook wp_header() e wp_footer() i quali dovranno essere aggiunti nell'apposito box di blocco.
+
+## Tag <script> in esame
+
+Prima di continuare è importante comprendere questo passaggio, il tag script a differenza degli altri due può avere differenti "modi" di scrittura dentro il sorgente, qui di seguito indico con tre esempi quali differenze si possono incontrare:
+
+### <script>
+Solitamente usato per inserire il codice javascript inline nella pagina in questo modo:
+```javascript
+<script>
+// Qui c'è il resto del codice
+</script>
+```
+
+### <script type="text/javascript">
+È uguale a quello precedente ma con l'aggiunta di `type="text/javascript"` al suo interno
+```javascript
+<script type="text/javascript">
+// Qui c'è il resto del codice
+</script>
+```
+
+### <script src="url/del/mio/script.js" >
+Questo a differenza dei due precedenti non ha codice inline ma ha la URL del file che il browser dovrà caricare nel quale è inserito il codice javascript da eseguire nella pagina, per esempio usato per caricare la libreria jQuery
+```javascript
+<script src="url/del/mio/script.js" ></script>
+```
+
+Come ha visto negli snippet qui sopra a seconda di come è scritto il tag script cambia il modo di utilizzare il tag `<---------SOMETHING--------->` per esempio se il tag script è così `<script>` allora dovrai usare questo metodo:
+```javascript
+<script><---------SOMETHING--------->maybename<---------SOMETHING---------></script>
+```
+Altrimenti se è scritto negli altri due "modi" lo snippet precedente dovrà essere scritto così:
+```javascript
+<script<---------SOMETHING--------->maybename/or/url/file<---------SOMETHING---------></script>
+```
+Notato  la differenza? È mninima ma c'è, nel secondo manca il simbolo "maggiore di" nel tag script.
 
 ## Come trovare gli script da bloccare
 
