@@ -28,7 +28,7 @@ Questo a differenza dei due precedenti non ha codice inline ma ha la URL del fil
 <script src="url/del/mio/script.js" ></script>
 ```
 
-Come ha visto negli snippet qui sopra a seconda di come è scritto il tag script cambia il modo di utilizzare il tag `<---------SOMETHING--------->` per esempio se il tag script è così `<script>` allora dovrai usare questo metodo:
+Come hai visto negli snippet qui sopra a seconda di come è scritto il tag script cambia il modo di utilizzare il tag `<---------SOMETHING--------->` per esempio se il tag script è così `<script>` allora dovrai usare questo metodo:
 ```javascript
 <script><---------SOMETHING--------->maybename<---------SOMETHING---------></script>
 ```
@@ -48,12 +48,12 @@ In questa pagine si deve ricercare la parte di codice che sarà da inserire nell
 Cercare lo script nel codice sorgente della pagina (da browser ctrl + u) e inserire così com'e nella text area separando gli script con `<---------SEP--------->`
 
 **Es google analitycs minificato:**
-```
+```javascript
 <script>(function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;e=o.createElement(i);r=o.getElementsByTagName(i)[0];e.src='https://www.google-analytics.com/analytics.js';r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));ga('create','UA-xxxxxxx-x','auto');ga('send','pageview');</script>
 ```
 
 **Es Facebook non minificato:**
-```
+```javascript
 <div id="fb-root"></div>
 <script>(function(d, s, id) {
   var js, fjs = d.getElementsByTagName(s)[0];
@@ -65,13 +65,13 @@ Cercare lo script nel codice sorgente della pagina (da browser ctrl + u) e inser
 ```
 
 **Es script esterno:**
-```
+```javascript
 <script async src="//192.168.1.10/italystrap/js.js"></script>
 ```
 
 Quindi il risultato dovrebbe essere questo>
 
-```
+```javascript
 <script>(function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;e=o.createElement(i);r=o.getElementsByTagName(i)[0];e.src='https://www.google-analytics.com/analytics.js';r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));ga('create','UA-xxxxxxx-x','auto');ga('send','pageview');</script>
 <---------SEP--------->
 <div id="fb-root"></div>
@@ -93,16 +93,16 @@ Dalla versione 2.2.0 è possible non bloccare quegli script (o altri contenuti b
 Inoltre sia per esclusione custom script da blocco automatico body, sia per blocca custom script in head e footer è possibile usare una specie di espressione regolare (una regex o espressione regolare serve per trovare all'interno di una stringa (testo) un determinato valore che può essere sia esatto sia un pattern di valori per trovare più di una occorrenza).
 
 Nel nostro caso per semplificare le cose (che sono comunque ancora complesse) è stato introdotto SOMETHING (che non ha nulla a che vedere con SEP), questo pattern serve per trovare un determinato script che contiene una parola specifica, quindi invece di copiare l'intero script così come viene stampato nel sorgente si può usare SOMETHING in questi due modi:
-```
+```javascript
 <script src="/assets/js/<---------SOMETHING--------->.js" ></script>
 ```
 oppure
-```
+```javascript
 <script<---------SOMETHING--------->esempio-facebook<---------SOMETHING--------->></script>
 ```
 Questi sopra bloccheranno tutti gli script javascript esterni del tipo:
 
-```
+```javascript
 <script src="/assets/js/file1.js"></script>
 <script src="/assets/js/file2.js"></script>
 <script src="/assets/js/dir1.file3.js ></script>
@@ -110,17 +110,17 @@ Questi sopra bloccheranno tutti gli script javascript esterni del tipo:
 ```
 
 Questo sotto invece bloccherà uno script inline (es GA):
-```
+```javascript
 <script><---------SOMETHING--------->GoogleAnalyticsObject<---------SOMETHING---------></script>
 ```
 e bloccherà lo snippet che contiene GoogleAnalyticsObject al suo interno:
-```
+```javascript
 <script>(function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;e=o.createElement(i);r=o.getElementsByTagName(i)[0];e.src='https://www.google-analytics.com/analytics.js';r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));ga('create','UA-xxxxxxx-x','auto');ga('send','pageview');</script>
 ```
 
 ## Ulteriore esempio per la textarea custom
 
-```
+```javascript
 <script>(function(){if(window===window.parent){document.getElementById('_wp_unfiltered_html_comment_disabled').name='_wp_unfiltered_html_comment';}})();</script>
 <---------SEP--------->
 <script<---------SOMETHING--------->parola<---------SOMETHING---------></script>
