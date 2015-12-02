@@ -51,6 +51,7 @@ Ti scompongo la pagina seguendo lo schema del plugin con un esempio di HTML dumm
     </body>
 </html>
 ```
+Come vedi da questo schema la pagina è suddivisa in 3 parti principali, quella centrale subirà il blocco automatico, la prima e la terza no.
 
 ## Tag `<script>` in esame
 
