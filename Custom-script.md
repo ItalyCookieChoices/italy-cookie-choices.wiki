@@ -7,7 +7,7 @@ Il plugin blocca in automatico tutti gli snippet contenuti nei tag: `<script></s
 I primi due lavorano solo sui widget e sul contenuto (ovvero gli articoli) e attualmente sono deprecati (ovvero in futuro probabilmente potrebbero essere eliminati), questi due non funzionano con i custom script, il terzo lavora su tutto ma con un criterio differente, header e footer sono lasciati a parte (perché in header e footer molto spesso ci sono script importanti per il funzionamento del sito).
 Ti scompongo la pagina seguendo lo schema del plugin con un esempio di HTML dummy (finto):
 
-## Contenuto in header
+### Contenuto in header
 ```html
 <!DOCTYPE html>
 <!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
@@ -24,7 +24,7 @@ Ti scompongo la pagina seguendo lo schema del plugin con un esempio di HTML dumm
         <?php wp_head(); ?>
     </head>
 ```
-## Contenuto in body
+### Contenuto in body
 ```html
     <body>
         <div>
@@ -33,7 +33,7 @@ Ti scompongo la pagina seguendo lo schema del plugin con un esempio di HTML dumm
         	</div>
         </div>
 ```
-## Contenuto in footer
+### Contenuto in footer
 ```html
 		<?php wp_footer(); ?>
         <script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
