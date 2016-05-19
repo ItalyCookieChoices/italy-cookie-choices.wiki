@@ -10,6 +10,8 @@ Nel pannello di Italy Cookie Choices clicca sul pulsante salva in modo da regist
 Nel plugin per il multilingua verrà aggiunto nella sezione stringhe le nuove stringhe da tradurre, se non ci fossero fai un refresh delle stringhe.
 
 ### WPML
-Issue #169
+Issue [#169](https://github.com/ItalyCookieChoices/italy-cookie-choices/issues/169#issuecomment-220307492)
+
 https://wpml.org/it/documentazione/guida-introduttiva/string-translation/
+
 https://wpml.org/it/faq/utilizzare-string-translation-con-una-lingua-predefinita-diversa-dallinglese/
