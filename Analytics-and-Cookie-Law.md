@@ -17,3 +17,7 @@ Allo stato attuale esiste la possibilità direttamente modificando il codice di 
 ```
 
 Qui il link con maggiori dettagli sul codice http://seoblog.giorgiotave.it/cookie-law-google-analytics/5192
+
+## Discussione sul forum sulla configurazione per analytics
+
+https://wordpress.org/support/topic/blocking-google-analytics-2/
