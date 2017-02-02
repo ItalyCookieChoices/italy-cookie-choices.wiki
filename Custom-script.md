@@ -219,3 +219,7 @@ Bene, i vari select (le tendine) svolgono la stessa funzione dello snippet prece
 ## Possibili problemi
 
 E' capitato un problema con una mappa di google il cui script era molto corposo e con il custom block dava un errore del PHP `Warning: preg_replace()` https://github.com/ItalyCookieChoices/italy-cookie-choices/issues/127 per ovviare a questo problema l'unico modo è applicare il lazyload alla mappa di google, sul repo ci sono diversi plugin che fanno questo, cerca quello che si adatta meglio alle tue esigenze ed evita quelli non aggiornati da almeno 6 mesi.
+
+## Interessante discussione sulla configurazione per analytics
+
+https://wordpress.org/support/topic/blocking-google-analytics-2/
