@@ -21,3 +21,9 @@ Qui il link con maggiori dettagli sul codice http://seoblog.giorgiotave.it/cooki
 ## Discussione sul forum sulla configurazione per analytics
 
 https://wordpress.org/support/topic/blocking-google-analytics-2/
+
+## Configurazione base con google analytics universal
+
+Il codice è stato copiato dal sorgente della pagina ed inserito nella apposita text area, se per qualche ragione il codice presente non combacia con quello usato per il blocco non funziona.
+
+![](http://www.overclokk.net/italy-cookie-choices/configurazione-base-universal-analytics.jpg)
