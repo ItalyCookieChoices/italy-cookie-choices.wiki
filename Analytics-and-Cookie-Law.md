@@ -24,6 +24,6 @@ https://wordpress.org/support/topic/blocking-google-analytics-2/
 
 ## Configurazione base con google analytics universal
 
-Il codice è stato copiato dal sorgente della pagina ed inserito nella apposita text area, se per qualche ragione il codice presente non combacia con quello usato per il blocco non funziona.
+Il codice è stato copiato dal sorgente della pagina ed inserito nella apposita text area, se per qualche ragione il codice presente nel sorgente non combacia con quello usato per il blocco allora il blocco non funzionerà.
 
 ![](http://www.overclokk.net/italy-cookie-choices/configurazione-base-universal-analytics.jpg)
