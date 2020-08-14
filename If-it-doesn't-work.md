@@ -5,11 +5,23 @@
 * Se funziona riattiva i plugin uno alla volta
 * Se non funziona riattiva il tema standard e riprova
 
+[en]
+
+* Clean the browser cache and cookies
+* Deactivate all others plugins (no the ICC)
+* If it works reactivate ono by one the plugins
+* If it does not work reactivate the WordPress standard theme and retry  
+
 ## Se ancora non funziona qui altre prove che si possono fare
 
 * Cancellare il plugin e ricaricarlo installandolo dal repo di WordPress
 * Oppure cancellarlo e ricaricarlo via FTP per esempio con filezilla
 * [Oppure cancellarlo e ricaricare una versione precedente](https://github.com/ItalyCookieChoices/italy-cookie-choices/releases)
+
+[en]
+* Delete and reinstalle the ICC plugin
+* Or re-upload from ftp
+* [Or reinstal from different version](https://github.com/ItalyCookieChoices/italy-cookie-choices/releases)
 
 ## Ulteriore test
 
@@ -29,13 +41,22 @@ In questo modo verranno visualizzati se presenti eventuali errori php (consiglio
 
 Ulteriori informazioni qui https://codex.wordpress.org/it:Debug_in_WordPress
 
+[en]
+https://wordpress.org/support/article/debugging-in-wordpress/
+
 ## Ricaricare i file di WordPress
 
 In alcuni casi il problema era proprio l'installazione di WordPress corrotta che causava problemi con gli aggiornamenti un altro tentativo è quello di ricaricare i file di WordPress aggiornato (https://it.wordpress.org/) via FTP sovrascrivendo quelli presenti, facendo questa operazione non si perde nulla poiché verranno sovrascritti solamente i file di sistema di WP, tutti i file personali saranno conservati, se hai paura puoi sempre fare un backup dei dati.
 
+[en]
+Re-upload WordPress files
+
 ## Fai delle prova anche su altri siti
 
 Se hai la possibilità fai delle prove anche su altri siti WordPress, anche in locale (sul tuo computer) va bene questo perché su alcuni siti ci possono essere già dei problemi irrisolti che causano conflitti, il test migliore sarebbe quello di fare anche un'installazione o un aggiornamento su un WordPress appena installato.
+
+[en]
+Try on other WordPress installation, remote and local.
 
 ## Informazioni utili che ci potrebbero servire
 
