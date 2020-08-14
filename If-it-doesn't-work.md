@@ -5,7 +5,7 @@
 * Se funziona riattiva i plugin uno alla volta
 * Se non funziona riattiva il tema standard e riprova
 
-[en]
+🇬🇧 
 
 * Clean the browser cache and cookies
 * Deactivate all others plugins (no the ICC)
