@@ -5,7 +5,7 @@
 * Se funziona riattiva i plugin uno alla volta
 * Se non funziona riattiva il tema standard e riprova
 
-🇬🇧 
+[en]
 
 * Clean the browser cache and cookies
 * Deactivate all others plugins (no the ICC)
@@ -19,7 +19,7 @@
 * [Oppure cancellarlo e ricaricare una versione precedente](https://github.com/ItalyCookieChoices/italy-cookie-choices/releases)
 
 [en]
-* Delete and reinstalle the ICC plugin
+* Delete and reinstall the ICC plugin
 * Or re-upload from ftp
 * [Or reinstal from different version](https://github.com/ItalyCookieChoices/italy-cookie-choices/releases)
 
@@ -51,7 +51,7 @@ In alcuni casi il problema era proprio l'installazione di WordPress corrotta che
 [en]
 Re-upload WordPress files
 
-## Fai delle prova anche su altri siti
+## Fai delle prove anche su altri siti
 
 Se hai la possibilità fai delle prove anche su altri siti WordPress, anche in locale (sul tuo computer) va bene questo perché su alcuni siti ci possono essere già dei problemi irrisolti che causano conflitti, il test migliore sarebbe quello di fare anche un'installazione o un aggiornamento su un WordPress appena installato.
 
@@ -62,11 +62,11 @@ Try on other WordPress installation, remote and local.
 
 alcune informazioni utili che potrebbero aiutarci ad aiutarti sono:
 
-* Versione PHP del server
-* Versione WordPress in uso
-* Eventuali errori del PHP (attiva il debug per vederli)
-* Lista dei plugin attivi
-* Configurazione del plugin (va bene anche screenshot)
-* Esito del test fatto precedentemente
-* Multisito o sito normale
-* Qualsiasi informazione possa essere utile
+* Versione PHP del server (PHP version)
+* Versione WordPress in uso (WP version)
+* Eventuali errori del PHP (attiva il debug per vederli) (PHP errors)
+* Lista dei plugin attivi (List of active plugins)
+* Configurazione del plugin (va bene anche screenshot) (ICC config)
+* Esito del test fatto precedentemente (Previous test result)
+* Multisito o sito normale (Multisite or single site)
+* Qualsiasi informazione possa essere utile (All other useful information available)
