@@ -1,1 +1,0 @@
-Spostata a questo indirizzo https://github.com/ItalyCookieChoices/italy-cookie-choices/wiki/Pages-in-pure-HTML

@@ -1,1 +1,0 @@
-A questo link puoi trovare la guida specifica per [WP Fastest Cache Fix](http://www.wpfastestcache.com/tutorial/italy-cookies-choices-fix/)
