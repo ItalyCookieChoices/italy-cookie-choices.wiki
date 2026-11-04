@@ -2,7 +2,7 @@
 
 Cookie Choices, formerly Italy Cookie Choices, asks the consent of your visitors by category and blocks the third party scripts, videos and maps until the consent.
 
-The documentation of the version 3.0 lives in the repository, next to the code it describes.
+The documentation of the version 3 lives in the repository, next to the code it describes.
 
 ## English
 
