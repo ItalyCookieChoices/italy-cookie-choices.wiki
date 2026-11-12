@@ -9,8 +9,12 @@ The documentation of the version 3 lives in the repository, next to the code it 
 * [Getting started](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/getting-started.md)
 * [Blocking the third parties](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/blocking.md)
 * [Consent log](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/consent-log.md)
+* [Cookie table](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/cookie-table.md)
 * [Multilingual sites](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/multilingual.md)
+* [Multisite networks](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/multisite.md)
 * [Integrations, for the developers](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/integrations.md)
+* [WP-CLI commands](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/wp-cli.md)
+* [Abilities for the AI tools](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/abilities.md)
 * [Upgrading from 2.x](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/upgrade-3.0.md)
 
 ## Italiano
@@ -18,8 +22,12 @@ The documentation of the version 3 lives in the repository, next to the code it 
 * [Guida introduttiva](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/guida-introduttiva.md)
 * [Blocco delle terze parti](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/blocco.md)
 * [Registro dei consensi](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/registro-consensi.md)
+* [Tabella dei cookie](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/tabella-cookie.md)
 * [Siti multilingua](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/multilingua.md)
+* [Reti multisito](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/multisito.md)
 * [Integrazioni, per gli sviluppatori](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/integrazioni.md)
+* [Comandi WP-CLI](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/wp-cli.md)
+* [Abilità per gli strumenti di IA](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/abilita.md)
 * [Aggiornamento dalla 2.x](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/it/aggiornamento-3.0.md)
 
 ## Help

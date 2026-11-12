@@ -1,4 +1,4 @@
-**Cookie Choices 3.1**
+**Cookie Choices 3.2**
 
 * [Home](Home)
 * [Documentation](https://github.com/ItalyCookieChoices/italy-cookie-choices/blob/master/docs/README.md)
